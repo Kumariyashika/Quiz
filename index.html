@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quiz Website</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="app">
+
+    <!-- HOME -->
+    <div id="home" class="screen active">
+        <h2>Welcome to Quiz</h2>
+
+        <div class="stats">
+            <div>🏅 Ranking <br><b>390</b></div>
+            <div>⭐ Points <br><b>1209</b></div>
+        </div>
+
+        <div class="btn-group">
+            <button class="btn red">Create</button>
+            <button class="btn green">Join</button>
+        </div>
+
+        <h3>Categories</h3>
+
+        <div class="categories">
+            <div class="cat">📜 History</div>
+            <div class="cat">📐 Maths</div>
+            <div class="cat">⚽ Sports</div>
+            <div class="cat">🌍 Geography</div>
+        </div>
+
+        <button class="next" onclick="startQuiz()">Start Quiz</button>
+    </div>
+
+    <!-- QUIZ -->
+    <div id="quiz" class="screen">
+        <p id="progress">1/5 Questions</p>
+
+        <div class="question" id="question"></div>
+
+        <div class="options" id="options"></div>
+
+        <button class="next" onclick="nextQuestion()">Next</button>
+    </div>
+
+    <!-- RESULT -->
+    <div id="result" class="screen">
+        <h2>Quiz Completed 🎉</h2>
+        <div class="score" id="score"></div>
+        <button class="next" onclick="restart()">Play Again</button>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
